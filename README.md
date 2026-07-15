@@ -34,11 +34,6 @@ Built with DDD, CQRS, the Result monad and a zero-downtime, forward-only migrati
 deployed over SSH to a Hetzner VPS + Neon Postgres. Its game-content catalog even builds on the
 LOTRO community's own tooling (LOTRO Companion) as a lore data source.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=koniecdev&show_icons=true&hide_border=true&locale=en" alt="koniecdev stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=koniecdev&layout=compact&hide_border=true" alt="top languages" />
-</p>
-
 ### 📫 Reach me
 
 <p align="left">
