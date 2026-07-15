@@ -1,5 +1,5 @@
-<h1 align="center">Mae govannen 👋, I'm Artur Koniec</h1>
-<h3 align="center">.NET Backend Engineer · Domain-Driven Design & Vertical Slice Architecture</h3>
+<h1 align="center">Mae govannen 🧝🏻‍♂️ I'm Artur - .NET Developer</h1>
+<h3 align="center">Forging robust .NET architectures in the fires of DDD and CQRS</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-14-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
